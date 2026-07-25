@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YOUR NAME — Data Science Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Signature element: charge rail, fills as the visitor scrolls -->
+  <div id="charge-rail">
+    <div class="charge-shell"><div class="charge-fill" id="chargeFill"></div></div>
+    <div class="charge-pct" id="chargePct">0%</div>
+  </div>
+
+  <!-- Cable line connecting each section, like charging stations -->
+  <div id="cable-track">
+    <svg width="2" height="100%"><line x1="1" y1="0" x2="1" y2="100%" stroke="#E4DFF5" stroke-width="2" stroke-dasharray="1 8" stroke-linecap="round"/></svg>
+    <div class="station" data-for="hero" style="--pos:12%"><span class="station-dot"></span></div>
+    <div class="station" data-for="about" style="--pos:38%"><span class="station-dot"></span></div>
+    <div class="station" data-for="education" style="--pos:62%"><span class="station-dot"></span></div>
+    <div class="station" data-for="experience" style="--pos:86%"><span class="station-dot"></span></div>
+  </div>
+
+  <!-- ================= HERO ================= -->
+  <section id="hero">
+    <div class="hero-eyebrow">// data scientist &amp; former developer</div>
+    <h1 class="hero-title">Hi, I'm <span class="accent">YOUR NAME</span>.<br>I turn data into decisions.</h1>
+    <p class="hero-sub">I write code, read numbers, and talk to people who need both explained simply. Currently plugged into commercial support at an EV charging company — replace this line with your real one-liner.</p>
+    <div class="hero-cta">
+      <a href="#about" class="btn btn-solid">Meet me ⚡</a>
+      <a href="mailto:[email protected]" class="btn btn-outline">Say hello</a>
+    </div>
+    <div class="scroll-cue"><span class="plug"></span> scroll to charge up</div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about">
+    <div class="about-grid">
+      <div class="portrait reveal"></div>
+      <div class="about-copy reveal">
+        <div class="eyebrow">About me</div>
+        <h2>From shipping code to shipping insights.</h2>
+        <p>I graduated as a developer, but these days you'll find me on the <strong>commercial / customer-support side</strong> of an EV charging company — translating what customers need into what the product and data can actually do. Replace this paragraph with your real story: how you got here, what you're curious about, what makes you, you.</p>
+        <p>I'm currently building toward <strong>data science</strong> — the analytical thinking from my dev background, the people-facing instincts from my current role, and a growing toolkit of statistics, Python, and visualization.</p>
+        <div class="tag-row">
+          <span class="tag">Python</span>
+          <span class="tag">SQL</span>
+          <span class="tag">Data Viz</span>
+          <span class="tag">Customer Insight</span>
+          <span class="tag">EV Tech</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION ================= -->
+  <section id="education">
+    <div class="section-head reveal">
+      <div class="eyebrow">Education</div>
+      <h2>What charged me up.</h2>
+    </div>
+    <div class="timeline">
+      <div class="item reveal">
+        <div class="item-date">20XX — 20XX</div>
+        <div class="item-body">
+          <h3>Degree in Computer Science / Software Development</h3>
+          <div class="org">Your University</div>
+          <p>Short description of your degree, focus areas, or a standout project. Swap this out for real coursework, thesis, or achievements.</p>
+          <div class="item-tags"><span class="chip">Algorithms</span><span class="chip">Databases</span><span class="chip">Capstone Project</span></div>
+        </div>
+      </div>
+      <div class="item reveal">
+        <div class="item-date">20XX</div>
+        <div class="item-body">
+          <h3>Data Science Certificate / Bootcamp</h3>
+          <div class="org">Program Name</div>
+          <p>Mention the specific skills gained here — statistics, machine learning basics, a tool you learned, or a certification.</p>
+          <div class="item-tags"><span class="chip">Statistics</span><span class="chip">Machine Learning</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE ================= -->
+  <section id="experience">
+    <div class="section-head reveal">
+      <div class="eyebrow">Experience</div>
+      <h2>Where I've plugged in.</h2>
+    </div>
+    <div class="timeline">
+      <div class="item reveal">
+        <div class="item-date">20XX — Present</div>
+        <div class="item-body">
+          <h3>Commercial / Customer Support Specialist</h3>
+          <div class="org">EV Charging Company Name</div>
+          <p>Describe what you actually do: supporting clients, solving technical issues, working cross-functionally with product or data teams, any metrics you improved.</p>
+          <div class="item-tags"><span class="chip">Client Relations</span><span class="chip">Technical Support</span><span class="chip">EV Infrastructure</span></div>
+        </div>
+      </div>
+      <div class="item reveal">
+        <div class="item-date">20XX — 20XX</div>
+        <div class="item-body">
+          <h3>Software Developer (or internship)</h3>
+          <div class="org">Company Name</div>
+          <p>Summarize a project you built, the stack you used, and an outcome or impact you're proud of.</p>
+          <div class="item-tags"><span class="chip">JavaScript</span><span class="chip">APIs</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <h2>Let's connect ⚡</h2>
+    <p>Open to data science roles, collaborations, or just a good conversation about EVs and code.</p>
+    <div class="footer-links">
+      <a href="mailto:[email protected]">[email protected]</a>
+      <a href="#">LinkedIn →</a>
+      <a href="#">GitHub →</a>
+      <a href="#">Resume ↓</a>
+    </div>
+    <div class="footer-note">Built with plain HTML, CSS &amp; JS — no frameworks required.</div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
